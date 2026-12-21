@@ -242,7 +242,7 @@
                     <plugin>
                         <groupId>org.panteleyev</groupId>
                         <artifactId>jpackage-maven-plugin</artifactId>
-                        <version>1.8.0</version>
+                        <version>1.9.0</version>
                         <configuration>
                             <name>AnimalesDeAsis</name>
                             <appVersion>${app.version}</appVersion>
@@ -278,7 +278,7 @@
                     <plugin>
                         <groupId>org.panteleyev</groupId>
                         <artifactId>jpackage-maven-plugin</artifactId>
-                        <version>1.8.0</version>
+                        <version>1.9.0</version>
                         <configuration>
                             <name>AnimalesDeAsis</name>
                             <appVersion>${app.version}</appVersion>
@@ -309,7 +309,7 @@
                     <plugin>
                         <groupId>org.panteleyev</groupId>
                         <artifactId>jpackage-maven-plugin</artifactId>
-                        <version>1.8.0</version>
+                        <version>1.9.0</version>
                         <configuration>
                             <name>AnimalesDeAsis</name>
                             <appVersion>${app.version}</appVersion>
